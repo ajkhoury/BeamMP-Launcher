@@ -9,6 +9,9 @@ cmake-build-release
 .https_debug/
 Launcher.cfg
 Resources/
+vcpkg_installed/
+build/
+CMakeUserPresets.json
 bin/
 compile_commands.json
 key
